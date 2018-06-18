@@ -3,7 +3,7 @@
 * [Bitcoin Cash](https://github.com/bigearth/bitbox-cli/wiki/Bitcoin-Cash-Class-v1-Spec)
 * [Block](https://github.com/bigearth/bitbox-cli/wiki/Block-Class-v1-Spec)
 * [Blockchain](https://github.com/bigearth/bitbox-cli/wiki/Blockchain-Class-v1.0-Spec)
-* Control
+* [Control](https://github.com/bigearth/bitbox-cli/wiki/Crypto-Class-v1.0-Spec)
 * Crypto
 * ECPair
 * Generating
