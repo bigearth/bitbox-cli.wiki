@@ -1,5 +1,5 @@
 
-* [Address](https://github.com/bigearth/bitbox-cli/wiki/Address-Class-v1.0-Spec)
+* [Address](https://github.com/bigearth/bitbox-cli/wiki/Address-Class-v1-Spec)
 * Bitcoin Cash
 * Block
 * Blockchain
