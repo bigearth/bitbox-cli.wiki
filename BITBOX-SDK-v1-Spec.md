@@ -13,6 +13,6 @@
 * [Network](https://github.com/bigearth/bitbox-cli/wiki/Network-Class-v1.0-Spec)
 * [RawTransaction](https://github.com/bigearth/bitbox-cli/wiki/RawTransaction-Class-v1.0-Spec)
 * [Script](https://github.com/bigearth/bitbox-cli/wiki/Script-Class-v1.0-Spec)
-* Transaction
+* [Transaction](https://github.com/bigearth/bitbox-cli/wiki/Transaction-Class-v1.0-Spec)
 * TransactionBuilder
 * Util
