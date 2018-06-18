@@ -1,0 +1,1 @@
+BITBOX SDK v1 Spec
