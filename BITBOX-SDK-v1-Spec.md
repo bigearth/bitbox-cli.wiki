@@ -12,6 +12,6 @@
 * [Mnemonic](https://github.com/bigearth/bitbox-cli/wiki/Mnemonic-Class-v1.0-Spec)
 * [Network](https://github.com/bigearth/bitbox-cli/wiki/Network-Class-v1.0-Spec)
 * [RawTransaction](https://github.com/bigearth/bitbox-cli/wiki/RawTransaction-Class-v1.0-Spec)
-* Script
+* [Script](https://github.com/bigearth/bitbox-cli/wiki/Script-Class-v1.0-Spec)
 * TransactionBuilder
 * Util
