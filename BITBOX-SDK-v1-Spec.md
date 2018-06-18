@@ -5,7 +5,7 @@
 * [Blockchain](https://github.com/bigearth/bitbox-cli/wiki/Blockchain-Class-v1.0-Spec)
 * [Control](https://github.com/bigearth/bitbox-cli/wiki/Crypto-Class-v1.0-Spec)
 * [Crypto](https://github.com/bigearth/bitbox-cli/wiki/Crypto-Class-v1.0-Spec)
-* ECPair
+* [ECPair](https://github.com/bigearth/bitbox-cli/wiki/ECPair-Class-v1.0-Spec)
 * Generating
 * HDNode
 * Mining
