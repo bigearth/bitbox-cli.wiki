@@ -10,7 +10,7 @@
 * [HDNode](https://github.com/bigearth/bitbox-cli/wiki/HDNode-Class-v1.0-Spec)
 * [Mining](https://github.com/bigearth/bitbox-cli/wiki/Mining-Class-v1.0-Spec)
 * [Mnemonic](https://github.com/bigearth/bitbox-cli/wiki/Mnemonic-Class-v1.0-Spec)
-* Network
+* [Network](https://github.com/bigearth/bitbox-cli/wiki/Network-Class-v1.0-Spec)
 * RawTransaction
 * Script
 * TransactionBuilder
