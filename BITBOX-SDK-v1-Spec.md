@@ -15,4 +15,4 @@
 * [Script](https://github.com/bigearth/bitbox-cli/wiki/Script-Class-v1.0-Spec)
 * [Transaction](https://github.com/bigearth/bitbox-cli/wiki/Transaction-Class-v1.0-Spec)
 * [TransactionBuilder](https://github.com/bigearth/bitbox-cli/wiki/TransactionBuilder-Class-v1.0-Spec)
-* Util
+* [Util](https://github.com/bigearth/bitbox-cli/wiki/Util-Class-v1.0-Spec)
