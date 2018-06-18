@@ -14,5 +14,5 @@
 * [RawTransaction](https://github.com/bigearth/bitbox-cli/wiki/RawTransaction-Class-v1.0-Spec)
 * [Script](https://github.com/bigearth/bitbox-cli/wiki/Script-Class-v1.0-Spec)
 * [Transaction](https://github.com/bigearth/bitbox-cli/wiki/Transaction-Class-v1.0-Spec)
-* TransactionBuilder
+* [TransactionBuilder](https://github.com/bigearth/bitbox-cli/wiki/TransactionBuilder-Class-v1.0-Spec)
 * Util
